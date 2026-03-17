@@ -1,7 +1,7 @@
 # Thiago-Portfolio
 #
 [Organizador6.css](https://github.com/user-attachments/files/26071095/Organizador6.css)
-[Organizador5.css](https://github.com/user-attachments/files/26071096/Organizador5.css)![maker](https://github.com/user-attachments/assets/55f16f78-a003-4168-b367-4546344ecf78)
+[Organizador5.css](https://github.com/user-attachments/files/26071096/Organizador5.css)
 [PROMPT-js.html](https://github.com/user-attachments/files/26071149/PROMPT-js.html)
 [word.css](https://github.com/user-attachments/files/26071148/word.css)
 [PROMPT-jsreserva.html](https://github.com/user-attachments/files/26071147/PROMPT-jsreserva.html)
