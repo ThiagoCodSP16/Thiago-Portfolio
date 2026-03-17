@@ -6,18 +6,12 @@
 [word.css](https://github.com/user-attachments/files/26071148/word.css)
 [PROMPT-jsreserva.html](https://github.com/user-attachments/files/26071147/PROMPT-jsreserva.html)
 [MOVIEjs.html](https://github.com/user-attachments/files/26071146/MOVIEjs.html)
-[esporte.css](https://github.com/user-attachments/files/26071145/esporte.css)
-[esporte - Copia.css](https://github.com/user-attachments/files/26071142/esporte.-.Copia.css)
+[esporte.css](https://github.com/user-attachments/files/26071145/esporte.css).
 [informatica.css](https://github.com/user-attachments/files/26071140/informatica.css)
-![esporte](https://github.com/user-attachments/assets/80b0fac2-9519-47b3-bd37-cc0865583f11)
 [Esportes.html](https://github.com/user-attachments/files/26071139/Esportes.html)
 [Informatica.html](https://github.com/user-attachments/files/26071138/Informatica.html)
 [FORMULARIOS.html](https://github.com/user-attachments/files/26071137/FORMULARIOS.html)
 [formulario2.css](https://github.com/user-attachments/files/26071136/formulario2.css)
-
-
-
-
 [FORMULARIOS7.html](https://github.com/user-attachments/files/26071101/FORMULARIOS7.html)
 [FORMULARIOS8.html](https://github.com/user-attachments/files/26071100/FORMULARIOS8.html)
 [Organizador1.css](https://github.com/user-attachments/files/26071099/Organizador1.css)
