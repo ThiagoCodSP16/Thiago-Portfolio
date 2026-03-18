@@ -1,5 +1,7 @@
-# Thiago-Portfolio
-#
+# Thiago Cod SP - ETEC Vila Formosa
+**Desenvolvimento de Sistemas | Sites 
+## Portfolio Live
+
 [Organizador6.css](https://github.com/user-attachments/files/26071095/Organizador6.css)
 [Organizador5.css](https://github.com/user-attachments/files/26071096/Organizador5.css)
 [PROMPT-js.html](https://github.com/user-attachments/files/26071149/PROMPT-js.html)
